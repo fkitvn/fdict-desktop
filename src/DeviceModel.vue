@@ -115,7 +115,7 @@ onMounted(async () => {
     pivot.rotation.y = -0.5;
     scene.add(pivot);
 
-    const gltf = await new GLTFLoader().loadAsync("/fkit-bang-lai.glb");
+    const gltf = await new GLTFLoader().loadAsync("/fdict-3d.glb");
     if (disposed) return;
     const obj = gltf.scene;
     const box = new THREE.Box3().setFromObject(obj);
