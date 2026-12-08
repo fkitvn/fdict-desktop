@@ -1,6 +1,6 @@
 [package]
 name = "fdict"
-version = "2.0.0"
+version = "2.0.1"
 description = "FDict cho máy tính Windows"
 authors = ["FKit"]
 edition = "2024"
