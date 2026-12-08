@@ -699,7 +699,7 @@ pub async fn save_pair(
             let message = match body.get("state").and_then(|value| value.as_str()) {
                 Some("updated") => "Đã cập nhật nghĩa mới.",
                 Some("same") => "Đã có trong danh sách.",
-                _ => "Đã lưu để học trên FDict One.",
+                _ => "Đã lưu để học trên FDict.",
             };
             let id = body
                 .get("id")

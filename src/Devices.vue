@@ -46,7 +46,7 @@ async function openShop() {
 
 function displayName(name) {
   const trimmed = typeof name === "string" ? name.trim() : "";
-  if (!trimmed || trimmed === "FDict One") return t("devices.modelName");
+  if (!trimmed || trimmed === "FDict" || trimmed === "FDict One") return t("devices.modelName");
   return trimmed;
 }
 
